@@ -4,7 +4,7 @@ JpNormalizer
 PDFをコピペして文字がひしゃげたりMacでファイル名をコピペしたときに濁点が分離したりするのを防ぐために康熙部首・CJK部首補助・UTF-8-MACのノーマライザーライブラリです。 
 日本語だけ高速にノーマライズしたい場合にお役立ていただけるかと思います。
 下記にてサンプルをご覧いただけます。文字の違いが分かりづらいのでバイナリ化したデータも表示するようにしています。
-[サンプル](http://uda2.com/github/jpnormalizer.php)
+[サンプル](https://uda2.com/github/jpnormalizer_sample.php)
 
 
 ---------------------------------
@@ -32,4 +32,8 @@ require "./jpnormalizer.php";
 $output = JpNormalizer::normalize($input);
 ```
 
+---------------------------------
+
+また、下記に制作経緯なんかも掲載しています。
+[サンプル](https://uda2.com/blog/jpnormalizer)
 
